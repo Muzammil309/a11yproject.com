@@ -2305,6 +2305,12 @@
 			"description": "Accessible videos not only help those with disabilities but benefits others who want to engage with your videos. Here's what you need to know to make your videos accessible.",
 			"additional": "Adobe",
 			"url": "https://blog.adobe.com/en/publish/2021/12/10/video-accessibility-guide-for-content-creators-and-viewers"
+		},
+		{
+			"title": "SRT and WebVTT subtitle converter",
+			"description": "Convert plain-text captions between SRT and WebVTT in your browser. Preview line breaks and timing without uploading the file. Position settings and styles are omitted.",
+			"additional": "SafeZoneOverlay",
+			"url": "https://safezoneoverlay.com/srt-to-vtt/"
 		}
 	],
 	"visionSimulators": [
